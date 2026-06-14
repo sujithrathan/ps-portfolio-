@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Skills Portfolio - Jeyraman Sujithrathan</title>
+  <!-- Google Fonts for Spider-Man / Ghost Aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Grotesk:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Spider Web Screen Overlay (THWIP transition effect) -->
+  <div class="comic-transition" id="comicTransition">
+    <div class="transition-burst">
+      <span class="transition-text" id="transitionText">THWIP!</span>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <div class="portfolio-container">
+
+    <!-- PAGE 1: COVER PAGE -->
+    <section class="screen cover-screen active" id="coverScreen">
+      <!-- Sunburst background is styled in CSS -->
+      <div class="screentone-overlay"></div>
+      
+      <!-- Classic Retro Comic Price Box & Code Authority Stamp -->
+      <div class="comic-price-box">
+        <div class="comic-price">2099</div>
+        <div class="comic-month">WEB</div>
+        <div class="comic-issue">#01</div>
+      </div>
+      
+      <div class="comic-code-stamp">
+        <div class="stamp-inner">
+          <span class="stamp-approved">APPROVED</span>
+          <span class="stamp-by">BY THE</span>
+          <span class="stamp-code">SPIDER-NET</span>
+          <span class="stamp-auth">CODE</span>
+          <span class="stamp-authority">AUTHORITY</span>
+        </div>
+      </div>
+
+      <!-- Top HUD Telemetry Panels -->
+      <div class="cover-hud-top-bar">
+        <div class="hud-widget hud-left-widget">
+          <div class="hud-widget-header">
+            <span class="hud-dot pulsing"></span>
+            <span class="hud-widget-title">SUIT DIAGNOSTICS</span>
+          </div>
+          <div class="hud-widget-content">
+            <div class="hud-stat-row"><span>CORE:</span> <span class="accent-cyan">ONLINE</span></div>
+            <div class="hud-stat-row"><span>WEB THREADS:</span> <span class="accent-pink">100%</span></div>
+            <div class="hud-stat-row"><span>SUIT OS VER:</span> <span>v2.099</span></div>
+          </div>
+        </div>
+        
+        <div class="hud-widget hud-right-widget">
+          <div class="hud-widget-header">
+            <span class="hud-widget-title">AUTHENTICATION</span>
+            <span class="hud-lock-icon">🔑</span>
+          </div>
+          <div class="hud-widget-content">
+            <div class="hud-stat-row"><span>PILOT KEY:</span> <span class="accent-green">VERIFIED</span></div>
+            <div class="hud-stat-row"><span>DOCK STABILITY:</span> <span class="accent-cyan">99.8%</span></div>
+            <div class="hud-stat-row"><span>STATUS:</span> <span>STANDBY</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Corner Spiderwebs -->
+      <div class="corner-web top-left-web"></div>
+      <div class="corner-web top-right-web"></div>
+      <div class="corner-web bottom-left-web"></div>
+      <div class="corner-web bottom-right-web"></div>
+      
+      <div class="cover-content">
+        <!-- Main Title Group -->
+        <div class="title-group">
+          <h1 class="main-title text-stroke">
+            <span class="title-row-1">PROFESSIONAL</span>
+            <span class="title-row-2">SKILLS</span>
+          </h1>
+          <!-- Skewed Comic Ribbon -->
+          <div class="comic-ribbon">
+            <span class="ribbon-text">PORTFOLIO</span>
+          </div>
+        </div>
+
+        <!-- Radial Web Layout for Cover Page -->
+        <div class="cover-web-container">
+          <!-- Web background overlay -->
+          <svg class="cover-web-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <!-- Web lines radiating from center -->
+            <line x1="50" y1="50" x2="50" y2="5" class="cover-web-line" />
+            <line x1="50" y1="50" x2="95" y2="50" class="cover-web-line" />
+            <line x1="50" y1="50" x2="50" y2="95" class="cover-web-line" />
+            <line x1="50" y1="50" x2="5" y2="50" class="cover-web-line" />
+            <line x1="50" y1="50" x2="81.8" y2="18.2" class="cover-web-line" />
+            <line x1="50" y1="50" x2="18.2" y2="81.8" class="cover-web-line" />
+            <line x1="50" y1="50" x2="81.8" y2="81.8" class="cover-web-line" />
+            <line x1="50" y1="50" x2="18.2" y2="18.2" class="cover-web-line" />
+            <!-- Concentric rings -->
+            <circle cx="50" cy="50" r="12" class="cover-web-ring" />
+            <circle cx="50" cy="50" r="24" class="cover-web-ring" />
+            <circle cx="50" cy="50" r="36" class="cover-web-ring" />
+            <circle cx="50" cy="50" r="45" class="cover-web-ring" />
+          </svg>
+
+          <!-- Central Circular Portrait Hub -->
+          <div class="cover-portrait-hub">
+            <div class="portrait-frame-wrapper">
+              <img src="creator_portrait.png" alt="Jeyraman Sujithrathan" class="cover-portrait-img">
+            </div>
+            <!-- HUD Viewfinder Bracket Decors -->
+            <div class="hud-corner-bracket tl"></div>
+            <div class="hud-corner-bracket tr"></div>
+            <div class="hud-corner-bracket bl"></div>
+            <div class="hud-corner-bracket br"></div>
+            <div class="hub-glowing-ring"></div>
+            <div class="hub-glowing-ring-outer"></div>
+            <div class="hud-scanner-line"></div>
+          </div>
+
+          <!-- Lateral HUD readouts flanking the portrait (hidden on mobile) -->
+          <div class="hud-lateral-readout lateral-left">
+            <div class="hud-readout-line">// PILOT_LOC</div>
+            <div class="hud-readout-line">LAT: 7.717° N</div>
+            <div class="hud-readout-line">LON: 81.692° E</div>
+          </div>
+          <div class="hud-lateral-readout lateral-right">
+            <div class="hud-readout-line">// SYS_INIT</div>
+            <div class="hud-readout-line">TARGET: LOCKED</div>
+            <div class="hud-readout-line">STATE: COGNITIVE</div>
+          </div>
+        </div>
+
+        <!-- Creator Details Node (styled as a glassmorphic card below portrait) -->
+        <div class="cover-details-card">
+          <div class="details-inner">
+            <span class="details-role">// PILOT DOSSIER // LEVEL 1</span>
+            <h2 class="details-name">JEYRAMAN SUJITHRATHAN</h2>
+            <p class="details-id">SERIAL: SA24610391 • SLIIT CITY UNI</p>
+            
+            <!-- Soft Skills metrics panel -->
+            <div class="details-metrics-panel">
+              <div class="metric-row">
+                <span class="metric-label">COMMS:</span>
+                <div class="metric-bar-container"><div class="metric-bar bar-comms"></div></div>
+                <span class="metric-val">95%</span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">TEAM:</span>
+                <div class="metric-bar-container"><div class="metric-bar bar-team"></div></div>
+                <span class="metric-val">90%</span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">ETHICS:</span>
+                <div class="metric-bar-container"><div class="metric-bar bar-ethics"></div></div>
+                <span class="metric-val">98%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Button Node -->
+        <div class="cover-action-node">
+          <button class="comic-btn enter-btn" onclick="navigateTo('tocScreen')">
+            <span class="btn-inner">INITIALIZE PORTFOLIO</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PAGE 2: TABLE OF CONTENTS (COMIC STRIP GRID) -->
+    <section class="screen toc-screen" id="tocScreen">
+      <div class="screentone-overlay"></div>
+      
+      <header class="toc-header">
+        <div class="header-left-group">
+          <button class="comic-btn mini-btn" onclick="navigateTo('coverScreen')">
+            <span class="btn-inner">« COVER</span>
+          </button>
+          
+          <!-- Theme Switcher Panel -->
+          <div class="theme-picker">
+            <span class="theme-label">SUIT STYLING:</span>
+            <div class="theme-buttons">
+              <button class="theme-btn active" id="themeBtnGhost" onclick="setTheme('ghost')">GHOST</button>
+              <button class="theme-btn" id="themeBtnStealth" onclick="setTheme('stealth')">STEALTH</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="toc-title-badge">
+          <h2>TABLE OF CONTENTS</h2>
+        </div>
+
+        <div class="header-right-group">
+          <button class="comic-btn mini-btn" style="margin-left: 0; background-color: var(--accent-purple);" onclick="navigateTo('endScreen')">
+            <span class="btn-inner" style="background-color: var(--accent-purple);">THE END »</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Spider Publisher Header Banner -->
+      <div class="toc-sub-banner">
+        <span>SUJITHRATHAN WEB-NET • SPIDER DIVISION</span>
+        <span class="banner-bullet">•</span>
+        <span>ISSUE #1</span>
+        <span class="banner-bullet">•</span>
+        <span>COLLECTOR'S EDITION</span>
+        <span class="banner-bullet">•</span>
+        <span>100% SOFT SKILLS</span>
+      </div>
+
+      <!-- Interactive Spider-Man Web Overlay (Only visible on desktop) -->
+      <div class="web-layout-bg">
+        <svg class="web-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <!-- Concentric polygon web lines -->
+          <polygon class="web-poly-ring outer-ring" points="88,50 79.1,25.6 56.6,12.6 31,17.1 14.3,37 14.3,63 31,82.9 56.6,87.4 79.1,74.4" />
+          <polygon class="web-poly-ring middle-ring" points="75,50 69.1,33.9 54.3,25.4 37.5,28.4 26.5,41.5 26.5,58.5 37.5,71.6 54.3,74.6 69.1,66.1" />
+          <polygon class="web-poly-ring inner-ring" points="62,50 59.2,42.3 52.1,38.2 44,39.6 38.7,45.9 38.7,54.1 44,60.4 52.1,61.8 59.2,57.7" />
+
+          <!-- Radial threads from center to each node -->
+          <line x1="50" y1="50" x2="88" y2="50" class="web-thread thread-1" />
+          <line x1="50" y1="50" x2="79.1" y2="25.6" class="web-thread thread-2" />
+          <line x1="50" y1="50" x2="56.6" y2="12.6" class="web-thread thread-3" />
+          <line x1="50" y1="50" x2="31" y2="17.1" class="web-thread thread-4" />
+          <line x1="50" y1="50" x2="14.3" y2="37" class="web-thread thread-5" />
+          <line x1="50" y1="50" x2="14.3" y2="63" class="web-thread thread-6" />
+          <line x1="50" y1="50" x2="31" y2="82.9" class="web-thread thread-7" />
+          <line x1="50" y1="50" x2="56.6" y2="87.4" class="web-thread thread-8" />
+          <line x1="50" y1="50" x2="79.1" y2="74.4" class="web-thread thread-9" />
+        </svg>
+        <!-- Center pulsing emblem inside web -->
+        <div class="web-center-emblem">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="filter: drop-shadow(0px 0px 8px var(--accent-red));">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-dasharray="2 2" opacity="0.3" />
+            <!-- Spider body -->
+            <g class="spider-body" style="transform-origin: 50px 50px; animation: corePulse 1.5s ease-in-out infinite alternate;">
+              <circle cx="50" cy="38" r="4" fill="var(--accent-red)" stroke="#000" stroke-width="1" />
+              <ellipse cx="50" cy="50" rx="6" ry="9" fill="var(--accent-red)" stroke="#000" stroke-width="1.2" />
+              <path d="M46,45 C35,40 28,30 25,20" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M45,49 C32,46 25,40 20,32" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M45,52 C30,54 24,62 20,70" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M46,55 C35,62 28,72 26,82" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M54,45 C65,40 72,30 75,20" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M55,49 C68,46 75,40 80,32" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M55,52 C70,54 76,62 80,70" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M54,55 C65,62 72,72 74,82" fill="none" stroke="var(--accent-red)" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Comic Book Panel Grid -->
+      <div class="comic-grid">
+        
+        <!-- Panel 1: Introduction -->
+        <div class="comic-panel-card" onclick="openTopic('introduction')">
+          <div class="panel-num">PANEL 1</div>
+          <div class="panel-sticker sticker-red">START!</div>
+          <div class="speech-tooltip">Soft skills are the secret weapons of the tech world!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Yellow) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#ffd43f" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Info Symbol -->
+              <circle cx="12" cy="7" r="1.5" fill="#fff" stroke="#000" stroke-width="1" />
+              <rect x="10.5" y="10" width="3" height="7" rx="0.5" fill="#fff" stroke="#000" stroke-width="1" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Introduction</h3>
+          <div class="panel-caption">The journey begins here...</div>
+        </div>
+
+        <!-- Panel 2: Emotional Intelligence -->
+        <div class="comic-panel-card" onclick="openTopic('emotional-intelligence')">
+          <div class="panel-num">PANEL 2</div>
+          <div class="panel-sticker sticker-pink">HOT!</div>
+          <div class="speech-tooltip">Controlling anger is easy. Being wise is the hard part!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light pink) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#ffe2e6" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Heart + Brain -->
+              <path d="M12,2C10.5,2 9.2,3 8.5,4.2C7.8,3 6.5,2 5,2C2.8,2 1,3.8 1,6C1,9.8 6.5,14 8.5,15.5C10.5,14 16,9.8 16,6C16,3.8 14.2,2 12,2M17.5,11.5C17.2,11.5 17,11.7 17,12C17,14.5 15,16.5 12.5,16.5C12.2,16.5 12,16.7 12,17C12,17.3 12.2,17.5 12.5,17.5C15.5,17.5 18,15 18,12C18,11.7 17.8,11.5 17.5,11.5M19.5,8.5C19.2,8.5 19,8.7 19,9C19,12.5 16.5,15.3 13.1,15.5L14,14.6C14.2,14.4 14.2,14.1 14,13.9C13.8,13.7 13.5,13.7 13.3,13.9L11.6,15.6L11.6,15.6C11.5,15.7 11.5,15.9 11.5,16C11.5,16.1 11.5,16.2 11.6,16.3L13.3,18C13.4,18.1 13.5,18.1 13.7,18.1C13.8,18.1 13.9,18.1 14,18C14.2,17.8 14.2,17.5 14,17.3L13.2,16.5C17.3,16.2 20,13 20,9C20,8.7 19.8,8.5 19.5,8.5Z" fill="#ff3b9a" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Emotional Intelligence</h3>
+          <div class="panel-caption">Mastering self & social awareness!</div>
+        </div>
+
+        <!-- Panel 3: CV Writing -->
+        <div class="comic-panel-card" onclick="openTopic('cv-writing')">
+          <div class="panel-num">PANEL 3</div>
+          <div class="panel-sticker sticker-blue">DOSSIER</div>
+          <div class="speech-tooltip">Behold, the blueprint of my professional career!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light blue) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#e3f2fd" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Folder Document -->
+              <path d="M19,5H5C3.9,5 3,5.9 3,7V17C3,18.1 3.9,19 5,19H19C20.1,19 21,18.1 21,17V7C21,5.9 20.1,5 19,5M19,17H5V7H19V17M7,8H17V10H7V8M7,11H17V13H7V11M7,14H14V16H7V14Z" fill="#3b9eff" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">CV Writing</h3>
+          <div class="panel-caption">Drafting the perfect professional resume.</div>
+        </div>
+
+        <!-- Panel 4: Code of Ethics -->
+        <div class="comic-panel-card" onclick="openTopic('code-of-ethics')">
+          <div class="panel-num">PANEL 4</div>
+          <div class="panel-sticker sticker-green">RULES</div>
+          <div class="speech-tooltip">Duty, safety, honor! This is the developer's creed!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light green) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#e8f5e9" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Ethics Shield -->
+              <path d="M12,2L4,5.5V11C4,16.1 7.4,20.8 12,22C16.6,20.8 20,16.1 20,11V5.5L12,2M18,11C18,15.1 15.4,18.8 12,19.9C8.6,18.8 6,15.1 6,11V6.8L12,4.1L18,6.8V11Z" fill="#00cc66" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Code of Ethics</h3>
+          <div class="panel-caption">Moral guidelines and accountability.</div>
+        </div>
+
+        <!-- Panel 5: Telephone Etiquette -->
+        <div class="comic-panel-card" onclick="openTopic('telephone-etiquette')">
+          <div class="panel-num">PANEL 5</div>
+          <div class="panel-sticker sticker-orange">RING!</div>
+          <div class="speech-tooltip">Ring ring! Good day, SCU Creator online!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light orange) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#fff3e0" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Retro Phone -->
+              <path d="M20,15.5c-1.2,0-2.4-0.2-3.6-0.6c-0.3-0.1-0.7,0-1,0.2l-2.2,2.2C10.8,15.9,8.1,13.2,6.7,10.7l2.2-2.2c0.3-0.3,0.4-0.7,0.2-1C8.7,6.4,8.5,5.2,8.5,4c0-0.5-0.5-1-1-1H4C3.5,3,3,3.5,3,4c0,9.4,7.6,17,17,17c0.5,0,1-0.5,1-1v-3.5C21,16,20.5,15.5,20,15.5z" fill="#ff9f3b" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Telephone Etiquette</h3>
+          <div class="panel-caption">Communicating with clarity and courtesy.</div>
+        </div>
+
+        <!-- Panel 6: Food Festival -->
+        <div class="comic-panel-card" onclick="openTopic('food-festival')">
+          <div class="panel-num">PANEL 6</div>
+          <div class="panel-sticker sticker-purple">CodeRED</div>
+          <div class="speech-tooltip">Café CodeRED! Purity, caffeine, and absolute teamwork!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light red) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#ffebee" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Fork & Spoon -->
+              <path d="M11,9H9V2H7V9H5V2H3V9C3,11.12 4.66,12.84 6.75,12.97V22H8.25V12.97C10.34,12.84 12,11.12 12,9V2H11V9M16,6V14H18.5V22H20.5V2H16C16,3.46 16,4.73 16,6Z" fill="#e61919" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Food Festival</h3>
+          <div class="panel-caption">Culinary teamwork & event planning.</div>
+        </div>
+
+        <!-- Panel 7: Negotiation Skills -->
+        <div class="comic-panel-card" onclick="openTopic('negotiation-skills')">
+          <div class="panel-num">PANEL 7</div>
+          <div class="panel-sticker sticker-purple">WIN-WIN</div>
+          <div class="speech-tooltip">A win-win deal or no deal! Let's shake on it!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light purple) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#f3e5f5" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Handshake -->
+              <path d="M22,10.06V11.94C22,12.76 21.36,13.43 20.55,13.5C20.3,14.65 19.3,15.5 18.1,15.5H17.5V17.06C17.5,17.88 16.86,18.55 16.05,18.62C15.8,19.77 14.8,20.62 13.6,20.62H11.5L8.44,17.56C8.16,17.28 8,16.9 8,16.5V13.88L6.44,12.31C5.86,11.73 5.86,10.78 6.44,10.2L8.59,8.05C9.17,7.47 10.12,7.47 10.7,8.05L12.5,9.85V6.5A1.5,1.5 0 0,1 14,5A1.5,1.5 0 0,1 15.5,6.5V11H17.5V9.5A1.5,1.5 0 0,1 19,8A1.5,1.5 0 0,1 20.5,9.5V11H22M1.5,11.5L6.5,6.5L8.5,8.5L4.5,12.5L7.5,15.5L6.5,16.5L1.5,11.5Z" fill="#8a2be2" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Negotiation Skills</h3>
+          <div class="panel-caption">Reaching agreements & win-win deals.</div>
+        </div>
+
+        <!-- Panel 8: Grooming & Etiquette -->
+        <div class="comic-panel-card" onclick="openTopic('grooming-etiquette')">
+          <div class="panel-num">PANEL 8</div>
+          <div class="panel-sticker sticker-yellow">SMART</div>
+          <div class="speech-tooltip">Dressed for success! A sharp mind in sharp threads!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light yellow) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#fffde6" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Necktie -->
+              <path d="M6,2L18,2L15,9L17,22L12,20L7,22L9,9Z" fill="#ffcd00" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Grooming & Etiquette</h3>
+          <div class="panel-caption">Professional appearance & confidence.</div>
+        </div>
+
+        <!-- Panel 9: Dining Etiquette -->
+        <div class="comic-panel-card" onclick="openTopic('dining-etiquette')">
+          <div class="panel-num">PANEL 9</div>
+          <div class="panel-sticker sticker-orange">TABLE</div>
+          <div class="speech-tooltip">Plates, forks, and the golden BMW rule!</div>
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" class="svg-icon">
+              <!-- Starburst (Light red/orange) -->
+              <polygon points="12,1 15,6 21,4 18,10 23,13 17,16 19,22 12,19 5,22 7,16 1,13 6,10 3,4 9,6" fill="#fbe9e7" stroke="#000" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Dining Plate -->
+              <path d="M12,22A10,10 0 1,0 2,12A10,10 0 0,0 12,22M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4M5,7V13H6V17H7V13H8V7H7.2V10.5H6.8V7H6V10.5H5M10.5,12A1.5,1.5 0 0,0 12,13.5A1.5,1.5 0 0,0 13.5,12V7H10.5V12M17.5,7V11H16V7H15V12C15,13.5 16.12,14.72 17.5,14.97V17H18.5V14.97C19.88,14.72 21,13.5 21,12V7H20V11H18.5V7H17.5Z" fill="#ff5722" stroke="#000" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="panel-title">Dining Etiquette</h3>
+          <div class="panel-caption">Mastering corporate dinner tables.</div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 3: TOPIC DETAIL SCREEN (COMIC DETAIL VIEW) -->
+    <section class="screen detail-screen" id="detailScreen">
+      <div class="screentone-overlay"></div>
+      
+      <header class="detail-header">
+        <div class="header-left-group">
+          <button class="comic-btn back-btn" onclick="navigateTo('tocScreen')">
+            <span class="btn-inner">« BACK TO TOC</span>
+          </button>
+        </div>
+        
+        <div class="detail-title-badge">
+          <h2 id="detailTitle">Topic Title</h2>
+        </div>
+
+        <div class="header-right-group">
+          <!-- Empty spacer to maintain layout symmetry -->
+        </div>
+      </header>
+
+      <!-- Comic Book Detail Page Panel -->
+      <div class="detail-panel">
+        <!-- Holographic HUD Spider Frame Overlay -->
+        <svg class="detail-hud-frame" viewBox="0 0 1000 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="hud-glow" x="-10%" y="-10%" width="120%" height="120%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Outer border paths -->
+          <rect x="12" y="12" width="976" height="576" fill="none" stroke="var(--primary-color)" stroke-width="1" opacity="0.25" rx="10" />
+          <rect x="16" y="16" width="968" height="568" fill="none" stroke="var(--primary-color)" stroke-width="2" filter="url(#hud-glow)" rx="8" />
+          
+          <!-- Corner Webs -->
+          <!-- Top Left -->
+          <path d="M16,50 L50,16 M16,84 L84,16 M16,118 L118,16 M16,16 L100,100" fill="none" stroke="var(--primary-color)" stroke-width="1.2" filter="url(#hud-glow)" />
+          <path d="M16,16 A70,70 0 0,1 86,16" fill="none" stroke="var(--accent-red)" stroke-width="1.2" stroke-dasharray="3 3" filter="url(#hud-glow)" />
+          <path d="M16,16 A120,120 0 0,1 136,16" fill="none" stroke="var(--primary-color)" stroke-width="1" opacity="0.4" />
+          
+          <!-- Top Right -->
+          <path d="M984,50 L950,16 M984,84 L916,16 M984,118 L882,16 M984,16 L900,100" fill="none" stroke="var(--primary-color)" stroke-width="1.2" filter="url(#hud-glow)" />
+          <path d="M984,16 A70,70 0 0,0 914,16" fill="none" stroke="var(--accent-red)" stroke-width="1.2" stroke-dasharray="3 3" filter="url(#hud-glow)" />
+          <path d="M984,16 A120,120 0 0,0 864,16" fill="none" stroke="var(--primary-color)" stroke-width="1" opacity="0.4" />
+          
+          <!-- Bottom Left -->
+          <path d="M16,550 L50,584 M16,516 L84,584 M16,482 L118,584 M16,584 L100,500" fill="none" stroke="var(--primary-color)" stroke-width="1.2" filter="url(#hud-glow)" />
+          <path d="M16,584 A70,70 0 0,0 86,584" fill="none" stroke="var(--accent-red)" stroke-width="1.2" stroke-dasharray="3 3" filter="url(#hud-glow)" />
+          <path d="M16,584 A120,120 0 0,0 136,584" fill="none" stroke="var(--primary-color)" stroke-width="1" opacity="0.4" />
+          
+          <!-- Bottom Right -->
+          <path d="M984,550 L950,584 M984,516 L916,584 M984,482 L882,584 M984,584 L900,500" fill="none" stroke="var(--primary-color)" stroke-width="1.2" filter="url(#hud-glow)" />
+          <path d="M984,584 A70,70 0 0,1 914,584" fill="none" stroke="var(--accent-red)" stroke-width="1.2" stroke-dasharray="3 3" filter="url(#hud-glow)" />
+          <path d="M984,584 A120,120 0 0,1 864,584" fill="none" stroke="var(--primary-color)" stroke-width="1" opacity="0.4" />
+
+          <!-- Center markings -->
+          <line x1="500" y1="16" x2="500" y2="28" stroke="var(--accent-red)" stroke-width="2" filter="url(#hud-glow)" />
+          <line x1="490" y1="16" x2="490" y2="22" stroke="var(--primary-color)" stroke-width="1" />
+          <line x1="510" y1="16" x2="510" y2="22" stroke="var(--primary-color)" stroke-width="1" />
+          <line x1="500" y1="584" x2="500" y2="572" stroke="var(--accent-red)" stroke-width="2" filter="url(#hud-glow)" />
+        </svg>
+
+        <div class="panel-accent-banner" id="detailPanelBanner">TOP SECRET FILE</div>
+        
+        <!-- Faint background spiderweb -->
+        <div class="detail-web-bg">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+            <line x1="50" y1="50" x2="50" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="100" y2="50" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="50" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="0" y2="50" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="100" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="0" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="100" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <line x1="50" y1="50" x2="0" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <circle cx="50" cy="50" r="15" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <circle cx="50" cy="50" r="30" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          </svg>
+        </div>
+        
+        <div class="detail-content-area" id="detailContentArea">
+          <!-- Dynamically populated content -->
+        </div>
+
+        <div class="detail-footer-bubble">
+          <div class="bubble-tail"></div>
+          <p class="bubble-text">Remember, mastering these skills is key to your professional success!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: END SCREEN -->
+    <section class="screen end-screen" id="endScreen">
+      <div class="screentone-overlay"></div>
+      
+      <!-- Faint background spiderweb -->
+      <div class="end-web-bg">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <line x1="50" y1="50" x2="50" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="100" y2="50" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="50" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="0" y2="50" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="100" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="0" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="100" y2="100" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <line x1="50" y1="50" x2="0" y2="0" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <circle cx="50" cy="50" r="15" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <circle cx="50" cy="50" r="30" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+          <circle cx="50" cy="50" r="45" fill="none" stroke="var(--primary-color)" stroke-width="0.5" opacity="0.15" />
+        </svg>
+      </div>
+
+      <div class="end-content">
+        <!-- Circular Pulsing End Node -->
+        <div class="end-burst-container">
+          <svg class="end-burst-web" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 100%; height: 100%; filter: drop-shadow(0 0 10px var(--primary-color));">
+            <circle cx="50" cy="50" r="42" fill="none" stroke="var(--primary-color)" stroke-width="2" stroke-dasharray="3 3" />
+            <circle cx="50" cy="50" r="32" fill="none" stroke="var(--primary-color)" stroke-width="1.5" />
+            <circle cx="50" cy="50" r="22" fill="none" stroke="var(--primary-color)" stroke-width="1" />
+            
+            <line x1="50" y1="5" x2="50" y2="95" stroke="var(--primary-color)" stroke-width="1" />
+            <line x1="5" y1="50" x2="95" y2="50" stroke="var(--primary-color)" stroke-width="1" />
+            <line x1="18.2" y1="18.2" x2="81.8" y2="81.8" stroke="var(--primary-color)" stroke-width="1" />
+            <line x1="18.2" y1="81.8" x2="81.8" y2="18.2" stroke="var(--primary-color)" stroke-width="1" />
+            
+            <!-- Spider center node -->
+            <circle cx="50" cy="50" r="6" fill="var(--accent-red)" />
+          </svg>
+          <h1 class="end-title text-stroke">THE END</h1>
+        </div>
+        
+        <div class="end-panel">
+          <p class="end-summary">"With great soft skills, there must also come great responsibility!" You have successfully traversed all 9 chapters of the Professional Skills dossier. The web is complete!</p>
+          <p class="end-signature">- JEYRAMAN SUJITHRATHAN (Sa24610391) • WITH GREAT POWER...</p>
+        </div>
+
+        <div class="end-buttons">
+          <button class="comic-btn mini-btn" onclick="navigateTo('tocScreen')">
+            <span class="btn-inner">« READ AGAIN</span>
+          </button>
+          <button class="comic-btn mini-btn enter-btn" onclick="navigateTo('coverScreen')">
+            <span class="btn-inner">COVER PAGE »</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
